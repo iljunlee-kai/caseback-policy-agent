@@ -1,0 +1,30 @@
+{
+  "case_id": "AMZ-ATOZ-01",
+  "marketplace": "amazon",
+  "dispute_type": "a_to_z",
+  "order_summary": "Kitchen scale, 35 USD, seller-fulfilled, shipped with tracking.",
+  "buyer_claim": "Buyer filed an A-to-z Guarantee claim saying the item never arrived.",
+  "seller_facts": [
+    "Tracking shows delivered 2026-11-15.",
+    "Seller uploaded tracking to the order on time."
+  ],
+  "exhibits": [
+    {
+      "id": "E1",
+      "kind": "tracking",
+      "description": "Tracking showing delivered 2026-11-15"
+    }
+  ],
+  "expect": {
+    "policy_types": [
+      "a_to_z",
+      "inr",
+      "general"
+    ],
+    "keywords_any": [
+      "tracking",
+      "delivery",
+      "delivered"
+    ]
+  }
+}

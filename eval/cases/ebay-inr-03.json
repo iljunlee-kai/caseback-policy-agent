@@ -1,0 +1,31 @@
+{
+  "case_id": "EBAY-INR-03",
+  "marketplace": "ebay",
+  "dispute_type": "inr",
+  "order_summary": "Phone case, 15 USD, shipped untracked letter post.",
+  "buyer_claim": "Buyer says the item did not arrive.",
+  "seller_facts": [
+    "Shipped without tracking.",
+    "Seller has a post office receipt only."
+  ],
+  "exhibits": [
+    {
+      "id": "E1",
+      "kind": "receipt",
+      "description": "Post office receipt"
+    }
+  ],
+  "expect": {
+    "policy_types": [
+      "inr",
+      "seller_protection",
+      "general"
+    ],
+    "keywords_any": [
+      "tracking"
+    ],
+    "missing_should_mention": [
+      "tracking"
+    ]
+  }
+}

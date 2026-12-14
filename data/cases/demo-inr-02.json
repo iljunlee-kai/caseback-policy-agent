@@ -1,0 +1,29 @@
+{
+  "case_id": "DEMO-INR-02",
+  "marketplace": "demo",
+  "dispute_type": "inr",
+  "order_summary": "Laptop, 980 USD, shipped 2026-11-10.",
+  "buyer_claim": "Buyer says the item was not received.",
+  "seller_facts": [
+    "Tracking shows delivered on 2026-11-13.",
+    "No signature confirmation was bought."
+  ],
+  "exhibits": [
+    {
+      "id": "E1",
+      "kind": "tracking",
+      "description": "Tracking page showing delivered 2026-11-13"
+    }
+  ],
+  "expect": {
+    "policy_types": [
+      "inr"
+    ],
+    "keywords_any": [
+      "signature"
+    ],
+    "missing_should_mention": [
+      "signature"
+    ]
+  }
+}

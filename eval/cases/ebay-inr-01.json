@@ -1,0 +1,35 @@
+{
+  "case_id": "EBAY-INR-01",
+  "marketplace": "ebay",
+  "dispute_type": "inr",
+  "order_summary": "Bluetooth headphones, 89 USD, shipped with tracking 2026-10-20.",
+  "buyer_claim": "Buyer opened an item not received request.",
+  "seller_facts": [
+    "Tracking shows delivered 2026-10-24 to the buyer's postal code.",
+    "Seller shipped within handling time."
+  ],
+  "exhibits": [
+    {
+      "id": "E1",
+      "kind": "tracking",
+      "description": "Tracking showing delivered 2026-10-24"
+    },
+    {
+      "id": "E2",
+      "kind": "order",
+      "description": "Order details with ship-to address"
+    }
+  ],
+  "expect": {
+    "policy_types": [
+      "inr",
+      "seller_protection",
+      "general"
+    ],
+    "keywords_any": [
+      "tracking",
+      "delivered",
+      "delivery"
+    ]
+  }
+}

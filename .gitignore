@@ -1,0 +1,9 @@
+# Policy text is saved by hand and stays out of the public repo
+data/policies/*.md
+!data/policies/README.md
+data/index/
+.env
+__pycache__/
+*.pyc
+.venv/
+eval/results/

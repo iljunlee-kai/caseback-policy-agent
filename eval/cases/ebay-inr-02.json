@@ -1,0 +1,33 @@
+{
+  "case_id": "EBAY-INR-02",
+  "marketplace": "ebay",
+  "dispute_type": "inr",
+  "order_summary": "Graphics card, 820 USD, shipped 2026-11-01.",
+  "buyer_claim": "Buyer says the parcel was never delivered.",
+  "seller_facts": [
+    "Tracking shows delivered 2026-11-04.",
+    "Signature confirmation was bought and the carrier recorded a signature."
+  ],
+  "exhibits": [
+    {
+      "id": "E1",
+      "kind": "tracking",
+      "description": "Tracking with signature record"
+    },
+    {
+      "id": "E2",
+      "kind": "receipt",
+      "description": "Shipping receipt showing signature confirmation"
+    }
+  ],
+  "expect": {
+    "policy_types": [
+      "inr",
+      "seller_protection",
+      "general"
+    ],
+    "keywords_any": [
+      "signature"
+    ]
+  }
+}

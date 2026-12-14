@@ -1,0 +1,32 @@
+{
+  "case_id": "DEMO-INR-01",
+  "marketplace": "demo",
+  "dispute_type": "inr",
+  "order_summary": "Vintage film camera, 240 USD, shipped 2026-11-02 with tracked shipping.",
+  "buyer_claim": "Buyer says the package never arrived.",
+  "seller_facts": [
+    "Tracking shows delivered on 2026-11-06 to the buyer's city and postal code on the order.",
+    "Item shipped to the address on the order."
+  ],
+  "exhibits": [
+    {
+      "id": "E1",
+      "kind": "tracking",
+      "description": "Carrier tracking page showing delivered 2026-11-06, city and postal code"
+    },
+    {
+      "id": "E2",
+      "kind": "order",
+      "description": "Order page showing the ship-to address"
+    }
+  ],
+  "expect": {
+    "policy_types": [
+      "inr"
+    ],
+    "keywords_any": [
+      "tracking",
+      "delivered"
+    ]
+  }
+}

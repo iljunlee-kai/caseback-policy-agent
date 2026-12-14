@@ -1,0 +1,27 @@
+{
+  "case_id": "EBAY-RET-01",
+  "marketplace": "ebay",
+  "dispute_type": "returns",
+  "order_summary": "Sneakers, 120 USD, listing allows 30-day returns.",
+  "buyer_claim": "Buyer asks for a return because the size does not fit.",
+  "seller_facts": [
+    "Buyer opened the request within 30 days.",
+    "Seller wants to offer a return as listed."
+  ],
+  "exhibits": [
+    {
+      "id": "E1",
+      "kind": "listing",
+      "description": "Listing return policy section"
+    }
+  ],
+  "expect": {
+    "policy_types": [
+      "returns",
+      "general"
+    ],
+    "keywords_any": [
+      "return"
+    ]
+  }
+}

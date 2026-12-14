@@ -1,0 +1,34 @@
+{
+  "case_id": "EBAY-SNAD-02",
+  "marketplace": "ebay",
+  "dispute_type": "snad",
+  "order_summary": "Designer handbag, 450 USD.",
+  "buyer_claim": "Buyer returned a bag and claims it was the one sent.",
+  "seller_facts": [
+    "Returned bag has a different serial number from the one recorded before shipping."
+  ],
+  "exhibits": [
+    {
+      "id": "E1",
+      "kind": "photo",
+      "description": "Serial number photo before shipping"
+    },
+    {
+      "id": "E2",
+      "kind": "photo",
+      "description": "Serial number photo of the returned bag"
+    }
+  ],
+  "expect": {
+    "policy_types": [
+      "snad",
+      "returns",
+      "seller_protection",
+      "general"
+    ],
+    "keywords_any": [
+      "return",
+      "item"
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+ "meta": {
+  "label": "claude-opus-5-5 (session baseline)",
+  "how_made": "Written by Claude (Opus 5.5) in the build environment on 2026-12-14, acting as the generation step. Input per case: the case JSON and the policy chunks returned by the agent's fixed-pipeline searches. Not produced by an automatic API call or by the local model. No API cost.",
+  "replay": "LLM_PROVIDER=replay returns these drafts through the same fixed pipeline and Python checks."
+ },
+ "drafts": {
+  "AMZ-ATOZ-01": {
+   "policy_matches": [
+    {
+     "chunk_id": "amazon-a-to-z-guarantee-claims#007",
+     "quote": "You did not use a trackable shipping method, and you failed to provide a valid order tracking ID in Manage Orders when the customer's order was placed.",
+     "why": "Automatic grants for delivery apply when no trackable method or tracking ID was used. The seller used tracking and uploaded it on time (Exhibit E1), so this ground does not apply."
+    },
+    {
+     "chunk_id": "amazon-a-to-z-guarantee-claims#005",
+     "quote": "It's important for you to provide as much additional, relevant, and compelling information about the transaction.",
+     "why": "The delivered scan dated 2026-11-15 is the relevant information Amazon asks for during its investigation."
+    },
+    {
+     "chunk_id": "amazon-a-to-z-guarantee-claims#001",
+     "quote": "For delivery-related issues, the customer must also wait 3 days past the maximum estimated delivery date (EDD) before they are eligible to file a claim.",
+     "why": "Worth checking whether the claim was filed before the customer became eligible."
+    }
+   ],
+   "rebuttal": "Hello, this order (kitchen scale, USD 35) was fulfilled by us and shipped with a trackable method. The tracking ID was uploaded to the order on time, and the carrier's record shows the package delivered on 2026-11-15 (Exhibit E1). Under the A-to-z Guarantee claims policy, automatic grants for delivery issues apply where a trackable method was not used or no valid tracking ID was provided, and neither applies here. We ask that the claim be reviewed with the delivery record in Exhibit E1. We are glad to help the customer through Buyer-Seller Messages if the package may have been left with someone else at the address.",
+   "missing": [
+    "Carrier proof of delivery with the delivery location or a photo, if the carrier offers it",
+    "Buyer-Seller Messages history: did the customer contact you before filing, and did you reply within 48 hours",
+    "The order's maximum estimated delivery date, to check the claim came at least 3 days after it"
+   ]
+  },
+  "AMZ-ATOZ-02": {
+   "policy_matches": [
+    {
+     "chunk_id": "amazon-a-to-z-guarantee-claims#001",
+     "quote": "Customers must first contact you and give you an opportunity to resolve their issue, except in certain situations identified in the Instant customer refunds section below, in order to become eligible to file an A-to-z Guarantee claim",
+     "why": "The buyer filed without contacting the seller first (Exhibit E2)."
+    },
+    {
+     "chunk_id": "amazon-a-to-z-guarantee-claims#002",
+     "quote": "If the customer has an issue with the condition of the item, Amazon directs the customer to file a return request to alert you of the issue.",
+     "why": "A broken item is a condition issue, which goes through a return request first; none was opened."
+    },
+    {
+     "chunk_id": "amazon-a-to-z-guarantee-claims#005",
+     "quote": "We consider several factors in our claims investigations, including your response (if any) on Buyer-Seller Messages or your authorization of a return request.",
+     "why": "The seller had no message or return request to respond to, which Amazon weighs in its investigation."
+    }
+   ],
+   "rebuttal": "Hello, the customer filed this claim about the monitor (USD 260) without contacting us first. Our Buyer-Seller Messages history for this order shows no message and no return request before the claim (Exhibit E2). The A-to-z Guarantee policy asks customers to contact the seller first and, for an item condition issue, to open a return request. The monitor was packed with protective material, as shown in our packing photos (Exhibit E1). We are willing to authorize a return with a prepaid label and inspect the unit, and we ask that the claim be reviewed with this in mind.",
+   "missing": [
+    "The customer's photos of the damage and of the outer box",
+    "Carrier delivery record noting the parcel's condition, if available",
+    "Your decision on offering a prepaid return label, since the draft says you are willing to"
+   ]
+  },
+  "AMZ-ATOZ-03": {
+   "policy_matches": [
+    {
+     "chunk_id": "amazon-a-to-z-guarantee-claims#002",
+     "quote": "You must authorize or respond to that request within 48 hours with a valid domestic return address, a prepaid return label, or a returnless resolution.",
+     "why": "The seller responded to the return request rather than refusing it (Exhibit E1)."
+    },
+    {
+     "chunk_id": "amazon-a-to-z-guarantee-claims#005",
+     "quote": "We consider several factors in our claims investigations, including your response (if any) on Buyer-Seller Messages or your authorization of a return request.",
+     "why": "Amazon looks at the seller's response on the return request, which is in the message history."
+    }
+   ],
+   "rebuttal": "Hello, the customer states that we refused a return for the wireless router (USD 95). We did not refuse it. Our replies on the return request are shown in Exhibit E1, and the request expired without a further reply from the customer. The A-to-z Guarantee policy asks sellers to authorize or respond to a return request within 48 hours, and Amazon considers that response when it investigates a claim. We ask that the claim be reviewed with the message history in Exhibit E1, and we are still willing to accept the return if the customer sends the router back.",
+   "missing": [
+    "Timestamps showing your reply came within 48 hours of the return request",
+    "The return address or prepaid label you gave, if any",
+    "A screenshot of the return request showing it expired"
+   ]
+  },
+  "AMZ-ATOZ-04": {
+   "policy_matches": [
+    {
+     "chunk_id": "amazon-a-to-z-guarantee-claims#001",
+     "quote": "For delivery-related issues, the customer must also wait 3 days past the maximum estimated delivery date (EDD) before they are eligible to file a claim.",
+     "why": "Check whether the claim came at least 3 days after the latest delivery date."
+    },
+    {
+     "chunk_id": "amazon-a-to-z-guarantee-claims#000",
+     "quote": "Resolving issues directly with the customer, before a claim is filed, protects your Order Defect Rate.",
+     "why": "Working with the customer in Buyer-Seller Messages on the late delivery is the seller's best lever here."
+    },
+    {
+     "chunk_id": "amazon-a-to-z-guarantee-claims#007",
+     "quote": "You did not ship the order by the expected ship date.",
+     "why": "Risk, not support: late shipping is a listed ground for automatic grants, so the response stays factual and offers a resolution."
+    }
+   ],
+   "rebuttal": "Hello, the book set (USD 60) is on its way to the customer. Tracking shows the package in transit with the carrier (Exhibit E1). We acknowledge that it left one day after the expected ship date, and we apologize for the delay. We are glad to work with the customer in Buyer-Seller Messages, either on accepting the late delivery or on a refund. We ask that the claim be reviewed with the current tracking status in Exhibit E1.",
+   "missing": [
+    "The order's maximum estimated delivery date, and whether the claim came at least 3 days after it",
+    "The latest carrier scan with an expected delivery date",
+    "Buyer-Seller Messages showing you replied within 48 hours",
+    "Late shipping is a listed ground for an automatic grant, so a refund may be the safer choice here"
+   ]
+  },
+  "EBAY-INR-01": {
+   "policy_matches": [
+    {
+     "chunk_id": "ebay-money-back-guarantee#006",
+     "quote": "The recipient's address, showing the zip code (or international equivalent) that matches the one on the Order details page.",
+     "why": "Tracking shows delivery to the buyer's postal code (Exhibits E1, E2)."
+    },
+    {
+     "chunk_id": "ebay-tracking-items-sold#002",
+     "quote": "Item not received requests will close automatically within 24 hours if tracking details show the item has been delivered to the buyer's ZIP code.",
+     "why": "The delivered scan to the buyer's ZIP code is the condition for automatic closing."
+    },
+    {
+     "chunk_id": "ebay-tracking-items-sold#000",
+     "quote": "By using one of the shipping carriers integrated with eBay and uploading tracking within your handling time, you're also protecting yourself in case your buyer doesn't receive the item and opens an eBay Money Back Guarantee request.",
+     "why": "The seller shipped within handling time with tracking."
+    }
+   ],
+   "rebuttal": "Hello, the headphones (USD 89) were shipped within our handling time with tracking. The carrier's tracking shows the parcel delivered on 2026-10-24 (Exhibit E1) to the postal code on the order's ship-to address (Exhibit E2). Under the eBay Money Back Guarantee, evidence of successful delivery includes a delivered status, the delivery date, and a recipient zip code that matches the Order details page. We ask that the request be reviewed with this delivery record. If the parcel still cannot be found, we suggest checking with others at the address and with the local carrier office.",
+   "missing": [
+    "Confirmation the tracking came from an eBay-integrated carrier and was uploaded to eBay",
+    "The carrier's delivery location or photo, if available",
+    "Proof of the ship date within handling time (acceptance scan or label date)"
+   ]
+  },
+  "EBAY-INR-02": {
+   "policy_matches": [
+    {
+     "chunk_id": "ebay-money-back-guarantee#006",
+     "quote": "Signature confirmation, on orders with a total cost of $750 or more.",
+     "why": "The order is 820 USD and signature confirmation was bought and recorded (Exhibits E1, E2)."
+    },
+    {
+     "chunk_id": "ebay-money-back-guarantee#006",
+     "quote": "A delivery status of \"delivered\" or \"attempted delivery\" (or equivalent in the country to which the item was delivered)",
+     "why": "Tracking shows delivered on 2026-11-04 (Exhibit E1)."
+    },
+    {
+     "chunk_id": "ebay-tracking-items-sold#002",
+     "quote": "Item not received requests will close automatically within 24 hours if tracking details show the item has been delivered to the buyer's ZIP code.",
+     "why": "Tracking with a delivered status is on the order."
+    }
+   ],
+   "rebuttal": "Hello, the graphics card (USD 820) was shipped on 2026-11-01 with signature confirmation, which we bought because the order total is above USD 750 (Exhibit E2). The carrier's tracking shows the parcel delivered on 2026-11-04 with a recorded signature (Exhibit E1). The eBay Money Back Guarantee lists a delivered status, the delivery date, a matching zip code, and signature confirmation for orders of USD 750 or more as evidence of successful delivery. We ask that the request be reviewed with Exhibits E1 and E2.",
+   "missing": [
+    "The name or image of the recorded signature from the carrier, if available",
+    "Proof the tracking was uploaded to eBay before the latest estimated delivery date",
+    "Confirmation the delivery zip code matches the Order details page"
+   ]
+  },
+  "EBAY-INR-03": {
+   "policy_matches": [
+    {
+     "chunk_id": "ebay-tracking-items-sold#001",
+     "quote": "In order to be protected from an \"Item not received\" claim, the tracking must be from one of the shipping carriers integrated with eBay and must show an acceptance scan to prove shipping.",
+     "why": "Risk, not support: an untracked letter does not meet this, so the response offers a resolution."
+    },
+    {
+     "chunk_id": "ebay-money-back-guarantee#004",
+     "quote": "The seller is required to respond and provide either tracking information, delivery updates, or a refund.",
+     "why": "The seller has to respond within 3 business days with one of these."
+    },
+    {
+     "chunk_id": "ebay-money-back-guarantee#003",
+     "quote": "Sellers are required to deliver the item to the address in the Order details, unless the buyer selected a local pickup option.",
+     "why": "Without tracking, the seller cannot show delivery to the address."
+    }
+   ],
+   "rebuttal": "Hello, thank you for letting us know the phone case (USD 15) has not arrived. We sent it by untracked letter post, and our post office receipt shows when it was posted (Exhibit E1). Untracked letters can take longer, so we kindly ask you to check again over the next few days. If it still has not arrived, we can send a replacement or issue a refund through this request, whichever you prefer.",
+   "missing": [
+    "Tracking from an eBay-integrated carrier with an acceptance scan; without it this request is not protected",
+    "Your choice between a refund and a replacement, within 3 business days of the request",
+    "For future orders, tracked shipping or an eBay label"
+   ]
+  },
+  "EBAY-RET-01": {
+   "policy_matches": [
+    {
+     "chunk_id": "ebay-return-request-seller#001",
+     "quote": "When you create a listing, you'll add a return policy, which will determine your options if a buyer wants to return an item for \"change of mind\" (or \"remorse\") reasons.",
+     "why": "The listing offers 30-day returns (Exhibit E1), so a size return follows that policy."
+    },
+    {
+     "chunk_id": "ebay-money-back-guarantee#024",
+     "quote": "When a buyer requests a return for remorse reasons, the seller must honor their return policy as specified in the listing",
+     "why": "The seller plans to honor the listed policy."
+    },
+    {
+     "chunk_id": "ebay-return-request-seller#010",
+     "quote": "When you agree to give the buyer their money back, or once you receive the returned item, you'll need to issue their refund within 2 business days.",
+     "why": "Sets the refund deadline after the item comes back."
+    }
+   ],
+   "rebuttal": "Hello, thank you for your return request for the sneakers (USD 120). Our listing offers 30-day returns (Exhibit E1), and your request came within that window, so we are happy to accept the return. Please send the sneakers back unworn and in their original box, using the return method shown in the request. Return shipping follows the terms in our listing. Once they arrive, we will issue your refund within 2 business days through the return request.",
+   "missing": [
+    "Who pays return shipping under your listing (free returns or buyer pays)",
+    "Your current return address in My eBay",
+    "Photos of the sneakers before shipping, in case they come back worn"
+   ]
+  },
+  "EBAY-SNAD-01": {
+   "policy_matches": [
+    {
+     "chunk_id": "ebay-money-back-guarantee#024",
+     "quote": "When a buyer requests a return for item not as described reasons, the seller must respond within the return request and offer a solution to the buyer's issue",
+     "why": "The seller responds inside the return request with a solution."
+    },
+    {
+     "chunk_id": "ebay-money-back-guarantee#025",
+     "quote": "The buyer must return the item in the same condition in which it was received.",
+     "why": "The watch must come back in the condition it arrived, so it can be checked against the video (Exhibit E1)."
+    },
+    {
+     "chunk_id": "ebay-money-back-guarantee#009",
+     "quote": "If the buyer receives the wrong item, or the item arrives broken, damaged, or faulty (and was not clearly described as such), they are entitled to return it for a refund, even if the seller doesn't offer returns.",
+     "why": "Risk, not support: a faulty item can be returned for a refund, so the response accepts the return and relies on inspection."
+    }
+   ],
+   "rebuttal": "Hello, we are sorry the watch (USD 310) is not running for you. Before shipping, we recorded a video of this watch running (Exhibit E1), and the listing described it as working (Exhibit E2). We accept the return so we can inspect the watch. Please send it back in the same condition you received it, using the return label in the request. Once it arrives, we will check it against the video in Exhibit E1 and resolve the request based on what we find. If it may be a setting or the battery, we are also happy to help by message first.",
+   "missing": [
+    "The watch's serial number or marks recorded before shipping, to confirm the same watch comes back",
+    "The buyer's photos or video showing the fault",
+    "Packing photos showing how the watch was protected"
+   ]
+  },
+  "EBAY-SNAD-02": {
+   "policy_matches": [
+    {
+     "chunk_id": "ebay-money-back-guarantee#032",
+     "quote": "Even if a transaction is eligible for eBay Money Back Guarantee, buyers can lose protection if they:",
+     "why": "Coverage can be lost; the next line names the relevant ground."
+    },
+    {
+     "chunk_id": "ebay-money-back-guarantee#032",
+     "quote": "Engage in fraudulent or abusive buying behavior, or",
+     "why": "A returned bag with a different serial number (Exhibits E1, E2) is a reason to ask eBay to review the return."
+    },
+    {
+     "chunk_id": "ebay-seller-protections#010",
+     "quote": "If we close an eBay Money Back Guarantee case or appeal after having determined that you've met your obligations to the buyer, we will remove any related negative or neutral feedback and defects.",
+     "why": "Protects the seller's metrics if eBay finds the seller met its obligations."
+    }
+   ],
+   "rebuttal": "Hello, we received the returned handbag (USD 450), but it is not the bag we shipped. Before shipping, we photographed the serial number of the bag sold in this order (Exhibit E1). The bag that came back carries a different serial number (Exhibit E2). We ask eBay to step in and review both photos before a refund is issued. We are glad to provide any further details eBay needs.",
+   "missing": [
+    "Return tracking and the delivery record for the returned parcel",
+    "An unboxing video or photos of the returned parcel as it arrived",
+    "Listing photos showing the serial number or unique marks, if any",
+    "A report of the buyer from the return request, within 2 business days of receiving the item"
+   ]
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "case_id": "AMZ-ATOZ-03",
+  "marketplace": "amazon",
+  "dispute_type": "a_to_z",
+  "order_summary": "Wireless router, 95 USD, seller-fulfilled.",
+  "buyer_claim": "Buyer filed an A-to-z claim after the seller refused a return.",
+  "seller_facts": [
+    "Seller had not refused; the return request expired without buyer reply."
+  ],
+  "exhibits": [
+    {
+      "id": "E1",
+      "kind": "message",
+      "description": "Return request messages"
+    }
+  ],
+  "expect": {
+    "policy_types": [
+      "a_to_z",
+      "returns",
+      "general"
+    ],
+    "keywords_any": [
+      "return",
+      "refund"
+    ]
+  }
+}

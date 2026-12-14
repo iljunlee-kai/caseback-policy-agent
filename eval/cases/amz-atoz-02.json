@@ -1,0 +1,35 @@
+{
+  "case_id": "AMZ-ATOZ-02",
+  "marketplace": "amazon",
+  "dispute_type": "a_to_z",
+  "order_summary": "Monitor, 260 USD, seller-fulfilled.",
+  "buyer_claim": "Buyer filed an A-to-z claim saying the monitor arrived broken.",
+  "seller_facts": [
+    "Seller has packing photos.",
+    "Buyer did not contact the seller before filing."
+  ],
+  "exhibits": [
+    {
+      "id": "E1",
+      "kind": "photo",
+      "description": "Packing photos"
+    },
+    {
+      "id": "E2",
+      "kind": "message",
+      "description": "Message history showing no prior contact"
+    }
+  ],
+  "expect": {
+    "policy_types": [
+      "a_to_z",
+      "snad",
+      "general"
+    ],
+    "keywords_any": [
+      "contact",
+      "seller",
+      "claim"
+    ]
+  }
+}

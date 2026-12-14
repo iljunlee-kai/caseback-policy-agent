@@ -1,0 +1,35 @@
+{
+  "case_id": "EBAY-SNAD-01",
+  "marketplace": "ebay",
+  "dispute_type": "snad",
+  "order_summary": "Used watch, 310 USD.",
+  "buyer_claim": "Buyer says the watch does not work, though the listing said working.",
+  "seller_facts": [
+    "Seller has a video of the watch running before shipping.",
+    "Buyer opened a return request."
+  ],
+  "exhibits": [
+    {
+      "id": "E1",
+      "kind": "video",
+      "description": "Video of the watch working before shipping"
+    },
+    {
+      "id": "E2",
+      "kind": "listing",
+      "description": "Listing description"
+    }
+  ],
+  "expect": {
+    "policy_types": [
+      "snad",
+      "returns",
+      "seller_protection",
+      "general"
+    ],
+    "keywords_any": [
+      "return",
+      "described"
+    ]
+  }
+}

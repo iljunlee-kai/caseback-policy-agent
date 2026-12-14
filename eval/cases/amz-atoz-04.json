@@ -1,0 +1,32 @@
+{
+  "case_id": "AMZ-ATOZ-04",
+  "marketplace": "amazon",
+  "dispute_type": "a_to_z",
+  "order_summary": "Book set, 60 USD, seller-fulfilled, shipped late.",
+  "buyer_claim": "Buyer filed an A-to-z claim because the item has not arrived by the latest delivery date.",
+  "seller_facts": [
+    "Tracking shows in transit.",
+    "Item shipped one day after the promised ship date."
+  ],
+  "exhibits": [
+    {
+      "id": "E1",
+      "kind": "tracking",
+      "description": "Tracking showing in transit"
+    }
+  ],
+  "expect": {
+    "policy_types": [
+      "a_to_z",
+      "inr",
+      "general"
+    ],
+    "keywords_any": [
+      "delivery",
+      "date"
+    ],
+    "missing_should_mention": [
+      "delivery"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "case_id": "DEMO-SNAD-01",
+  "marketplace": "demo",
+  "dispute_type": "snad",
+  "order_summary": "Leather jacket size M, 180 USD.",
+  "buyer_claim": "Buyer says the jacket is a different color from the listing.",
+  "seller_facts": [
+    "Listing photos and description say dark brown.",
+    "Seller took photos before shipping showing the same jacket."
+  ],
+  "exhibits": [
+    {
+      "id": "E1",
+      "kind": "photo",
+      "description": "Pre-shipping photos of the jacket"
+    },
+    {
+      "id": "E2",
+      "kind": "listing",
+      "description": "Listing page with description and photos"
+    }
+  ],
+  "expect": {
+    "policy_types": [
+      "snad",
+      "general"
+    ],
+    "keywords_any": [
+      "photos",
+      "listing"
+    ]
+  }
+}
